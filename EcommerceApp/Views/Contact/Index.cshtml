@@ -1,0 +1,28 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model EcommerceApp.Models.ContactViewModel
+<h2>Contact Us</h2>
+<hr></hr>
+
+<form action="/" method="post" style="max-width:500px">
+
+      <div class="mb-3">
+          <input type="text" placeholder="Enter Your Name" class="form-control" asp-for="Name"></input>
+          <span asp-validation-for="Name" class="text-danger"></span>
+      </div>
+
+    <div class="mb-3">
+        <input type="text" placeholder="Enter Your Email" class="form-control" asp-for="Email"></input>
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <textarea class="form-control" placeholder="Message" asp-for="Message"></textarea>
+        <span asp-validation-for="Message" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
